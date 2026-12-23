@@ -90,7 +90,7 @@ const MODEL_MAPPING = {
   'kimi': 'moonshotai/kimi-k3.1-pro',
   'mistral-large': 'mistralai/mistral-large-4-1t-a52b', // always the damn comma
   'qwen': 'qwen/qwen4-35b-a3b',
-  'maw': 'Mawdistical/Kuwutu-7B-GGUF'
+ 
 };
 
 // Used when an unrecognized alias is requested. Must point at a live model.
