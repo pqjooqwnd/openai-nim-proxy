@@ -16,8 +16,8 @@ const PORT = process.env.PORT || 3000;
 // ─── Configuration ──────────────────────────────────────────────────────
 
 const NIM_API_BASE = process.env.NIM_API_BASE || 'https://integrate.api.nvidia.com/v1';
-const NIM_API_KEY = process.env.NIM_API_KEY;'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'
-const CLIENT_AUTH_KEY = process.env.CLIENT_AUTH_KEY || '7d9f201802e7cefdadf57a9919f9f4718ca344fff33f16c51af4805d252b3c50'
+const NIM_API_KEY = process.env.NIM_API_KEY;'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'
+const CLIENT_AUTH_KEY = process.env.CLIENT_AUTH_KEY || '88b31bcea63055f7f3c1bc66c85aebb38f6a1f14ec7e6c523be38cac7dc58d12'
 const ENABLE_THINKING_MODE = process.env.ENABLE_THINKING_MODE === 'true';
 const SKIP_VALIDATION = process.env.SKIP_VALIDATION === 'true';
 const DISCORD_WEBHOOK_URL = process.env.DISCORD_WEBHOOK_URL;
