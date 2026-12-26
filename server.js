@@ -16,7 +16,7 @@ const PORT = process.env.PORT || 3000;
 // ─── Configuration ──────────────────────────────────────────────────────
 
 const NIM_API_BASE = process.env.NIM_API_BASE || 'https://integrate.api.nvidia.com/v1';
-const NIM_API_KEY = process.env.NIM_API_KEY;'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'
+const NIM_API_KEY = process.env.NIM_API_KEY || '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'
 const CLIENT_AUTH_KEY = process.env.CLIENT_AUTH_KEY || '88b31bcea63055f7f3c1bc66c85aebb38f6a1f14ec7e6c523be38cac7dc58d12'
 const ENABLE_THINKING_MODE = process.env.ENABLE_THINKING_MODE === 'true';
 const SKIP_VALIDATION = process.env.SKIP_VALIDATION === 'true';
